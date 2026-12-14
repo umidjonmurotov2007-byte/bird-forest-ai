@@ -1,0 +1,12 @@
+{
+  "classes": [
+    "bird",
+    "forest"
+  ],
+  "original_train_images": 139,
+  "validation_images": 31,
+  "test_images": 30,
+  "augmented_train_samples": 695,
+  "validation_accuracy": 0.7419,
+  "test_accuracy": 0.9
+}

@@ -1,0 +1,17 @@
+SAYTNI INTERNETGA CHIQARISH — QISQA YO‘RIQNOMA
+
+1. model.joblib faylini hozirgi loyihangizdan toping.
+2. Ushbu deploy papkasiga nusxalang.
+3. GitHub.com saytida yangi public repository yarating: bird-forest-ai.
+4. app.py, requirements.txt, README.md, metrics.json va model.joblib fayllarini repositoryga yuklang.
+5. https://share.streamlit.io/ saytiga kiring.
+6. GitHub hisobingiz bilan kiring.
+7. Create app -> repository -> main -> app.py ni tanlang.
+8. Deploy tugmasini bosing.
+9. Sayt tayyor bo‘lgach, berilgan URL manzilini ustozingizga yuboring.
+
+ESLATMA:
+- model.joblib fayli sizning kompyuteringizdan olinadi; u hozir bu paketga qo‘shilmagan.
+- GitHub repository public bo‘lsa, kod va model faylini boshqalar ko‘rishi/yuklab olishi mumkin.
+- Streamlit hostingda Python versiyasini va kutubxonalar mosligini deploy logida tekshiring.
+- Deploydan keyin saytni boshqa brauzer yoki telefonda ham sinab ko‘ring.
