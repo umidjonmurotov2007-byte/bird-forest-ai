@@ -1,5 +1,6 @@
 streamlit
+joblib
 numpy
 Pillow
 scikit-learn
-joblib
+scikit-image
